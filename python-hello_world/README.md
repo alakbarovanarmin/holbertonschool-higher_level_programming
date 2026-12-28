@@ -7,3 +7,4 @@
 # 6-concat.py: print Welcome to Holberton School! with concat str1 and str2
 # 7-edges.py: word_first_3 contain the first 3 letters of the variable word, word_last_2 contain the last 2 letters of the variable word, middle_word contain the value of the variable word without the first and last letters
 # print object-oriented programming with Python
+# prints The Zen of Python, by TimPeters
