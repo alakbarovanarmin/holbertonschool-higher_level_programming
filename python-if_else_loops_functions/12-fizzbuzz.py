@@ -9,4 +9,3 @@ def fizzbuzz():
             print("Fizz")
         else:
             print(num)
-
