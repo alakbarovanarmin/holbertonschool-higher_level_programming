@@ -2,11 +2,11 @@
 def fizzbuzz():
     for num in range(1,101):
         if num % 3 == 0 and num % 5 == 0:
-            print("{}".format("FizzBuzz"))
+            print("{}".format("FizzBuzz"), end=" ")
         elif num % 5 == 0:
-            print("{}".format("Buzz"))
+            print("{}".format("Buzz"), end=" ")
         elif num % 3 == 0 :
-            print("{}".format("Fizz"))
+            print("{}".format("Fizz"), end=" ")
         else:
-            print("{}".format(num))
+            print("{}".format(num), end=" ")
 
