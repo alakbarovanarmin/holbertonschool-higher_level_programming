@@ -4,4 +4,4 @@ def add(a, b):
     b = 2
     print("{} + {} = {}".format(a, b, a+b))
 if "__name__" = "__main__":
-    print(add(a, b))
+    add(a, b)
