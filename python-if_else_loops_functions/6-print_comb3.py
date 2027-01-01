@@ -2,4 +2,4 @@
 for a in range(10):
     for b in range(10):
         if "{}{}".format(a,b) < "{}{}".format(b, a):
-            print("{}{}".format(a,b), end = ", ")
+            print("{}{}".format(a,b), end=", ")
