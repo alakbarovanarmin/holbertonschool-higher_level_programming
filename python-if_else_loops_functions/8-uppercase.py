@@ -1,3 +1,6 @@
 #!/usr/bin/python3
-def uppercase(str):
-    return str.upper()
+def uppercase(c):
+    if 65 <= ord(c) <= 91:
+        return True
+    else:
+        return False
