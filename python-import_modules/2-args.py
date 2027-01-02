@@ -3,7 +3,7 @@ import sys
 length = len(sys.argv)
 if __name__ == "__main__":
     if length != 0:
-        print("{} arguments:".format(length))
+        print("{} arguments:".format(length - 1))
         for index in range(1, length):
             print("{}: {}".format(index, sys.argv[index]))
             index += 1
