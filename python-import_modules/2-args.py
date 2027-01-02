@@ -7,6 +7,6 @@ if __name__ == "__main__":
         for argumets in length:
             index += 1
             print("{} arguments:".format(length))
-            print("{}: {}".format(index, sys.argv[index-1]))
+            print("{}: {}".format(index, arguments))
     else:
         print("{} arguments.".format(0))
